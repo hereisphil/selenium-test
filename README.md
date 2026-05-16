@@ -2,4 +2,4 @@
 
 ## Saturday, May 16, 2026
 
-### From a Starbucks in Antigua, Guatemala
+### YouTube Video <https://youtu.be/0bHHwCq7gHA>

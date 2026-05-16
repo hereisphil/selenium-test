@@ -5,7 +5,7 @@
         "dev": "next dev",
         "build": "next build",
         "start": "next start",
-        "external test": "node external.test.js",
+        "externalTest": "node external.test.js",
         "test": "NODE_OPTIONS=--experimental-vm-modules jest internal.test.js"
     },
     "dependencies": {
